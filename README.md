@@ -1,2 +1,2 @@
-# EB--Reading
+# EB-Reading
 EB Reading
